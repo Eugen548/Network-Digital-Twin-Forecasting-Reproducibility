@@ -1,6 +1,6 @@
 # Data availability — proposed deposition
 
-The associated Zenodo artifact deposit has reserved DOI `10.5281/zenodo.25339442`. It is not yet registered or publicly available; file upload is incomplete. Proposed distribution remains subject to rights and disclosure review.
+The associated Zenodo artifact deposit has reserved DOI `10.5281/zenodo.25339442`. It is not yet registered or publicly available; file upload is incomplete. The rights holder approved the stated license policy and retained experimental metadata; actual public distribution remains pending final release and origin checks.
 
 - Prospective numerical evidence (180 attack-bearing and 30 benign-only runs): original recorded numerical inputs preserved in the verified offline derivative; includes timestamps and run identifiers.
 - Selected weights (24 files): separate archive with unchanged weight SHA-256 values, source-path metadata removed. Only load trusted serialized weights in an isolated environment.

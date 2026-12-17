@@ -1,6 +1,6 @@
 # Evaluating a Network Digital Twin for Multi-Stage Cyberattack Forecasting: Predictive Gains and Operational Trade-Offs
 
-**Public-distribution candidate — approval pending.** No release has been published for this candidate. The associated Zenodo artifact deposit has reserved DOI `10.5281/zenodo.25339442`; registration and public availability are pending.
+**Private release candidate — license policy approved; publication pending.** No release has been published for this candidate. The associated Zenodo artifact deposit has reserved DOI `10.5281/zenodo.25339442`; registration and public availability are pending.
 
 This repository contains the numerical reproduction code and selected immutable source references for CPU-only forecasting evaluated on 180 independent prospective attack-bearing runs and 30 benign-only runs, across 26 model/profile cells. It preserves positive and adverse findings. The benign alarm diagnostic and retrospective IDS analysis are not confirmatory model comparisons.
 
@@ -24,4 +24,4 @@ python -B recompute_prospective.py --data /path/to/prospective_numeric --out off
 ```
 This recalculates point AUPRC and coverage across five analysis populations plus the full benign-only episode accounting and bootstrap. It does not rerun the real documentary gate. The optional full command (omit --point-only) invokes the original statistical routines; the complete portable full bootstrap has not been independently run in this staging environment.
 
-See [CODE_REFERENCE.md](CODE_REFERENCE.md) for reproduction boundaries and [LICENSE_STATUS.md](LICENSE_STATUS.md) for the pending license decisions. The reserved testing split is not distributed.
+See [CODE_REFERENCE.md](CODE_REFERENCE.md) for reproduction boundaries and [LICENSE_STATUS.md](LICENSE_STATUS.md) for the file-scoped license terms and remaining reference-origin checks. The reserved testing split is not distributed.

@@ -1,5 +1,10 @@
 # Licensing and distribution status
 
-Policy proposed: MIT for original project software; CC BY 4.0 for approved research outputs and selected model weights (where the rights holder may license them). The original development data is proposed for controlled access. Third-party components retain their applicable terms. No license grant is made by this candidate. Rights-holder identification, contributor/institutional authorization, and third-party origin/notice verification remain required before release. In-tree `vendor` names identify vendored source references, not proof of third-party ownership or of a particular license. The pinned NumPy and Matplotlib dependencies are installed separately; their code is not redistributed here.
+Copyright (c) 2026 Cătălin-Eugen Bucur for the original eligible software, as confirmed by the rights holder.
 
-Do not publish this candidate or assign a repository-wide MIT license until the release scope and ownership/permissions have been confirmed. License terms must not override external component terms or controlled-data conditions.
+- [MIT](licenses/MIT.txt) applies to original project software identified in [MIT_SCOPE.txt](licenses/MIT_SCOPE.txt), including exact byte-identical copies of those files. The grant does not override existing third-party rights or notices.
+- [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies to the eligible, rights-holder-approved original research outputs in `evidence/`, `figures/`, and `source_aggregates/`, and to approved original numerical evidence, auxiliary data and selected model weights in the separate artifact deposit when released. Cite the four creators in CITATION.cff. Third-party material is excluded.
+- Other source references in [REFERENCE_SCOPE_PENDING.txt](licenses/REFERENCE_SCOPE_PENDING.txt) require origin/notice verification before a specific license grant; no new grant is made for those files. A vendor directory name alone is not evidence of third-party origin. External components retain their applicable terms.
+- The exact development dataset remains a separate controlled-access candidate. Reserved testing data, private deployment archives and raw network captures are excluded. NumPy and Matplotlib are separately installed dependencies, not redistributed here.
+
+This is not a repository-wide MIT grant. The repository and artifact deposit are not yet publicly released; publication requires the remaining release checks. No change has been made to frozen source files or evidence.
