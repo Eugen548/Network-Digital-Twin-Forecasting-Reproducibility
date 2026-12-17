@@ -1,0 +1,56 @@
+{
+  "$id": "e9r2/Ledger/v01",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "append-only hash chain; evaluator opens read-only",
+  "properties": {
+    "commit_wall_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "entry_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "key": {
+      "description": "unique; duplicate key is rejected",
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "observation",
+        "snapshot",
+        "prediction",
+        "alarm"
+      ]
+    },
+    "payload_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "prev_entry_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "e9r2.ledger_entry/1"
+    },
+    "seq": {
+      "minimum": 0,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "seq",
+    "key",
+    "kind",
+    "payload_sha256",
+    "prev_entry_sha256",
+    "entry_sha256",
+    "commit_wall_ns"
+  ],
+  "title": "Ledger",
+  "type": "object"
+}

@@ -1,0 +1,49 @@
+{
+  "$id": "e9r2/SensorHealth/v01",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "availability_time_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "from_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "opaque_run_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "e9r2.sensor_health/1"
+    },
+    "sensor_id": {
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "READY",
+        "DEGRADED",
+        "GAP",
+        "UNKNOWN"
+      ]
+    },
+    "to_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "sensor_id",
+    "opaque_run_id",
+    "state",
+    "from_ns",
+    "availability_time_ns"
+  ],
+  "title": "SensorHealth",
+  "type": "object"
+}

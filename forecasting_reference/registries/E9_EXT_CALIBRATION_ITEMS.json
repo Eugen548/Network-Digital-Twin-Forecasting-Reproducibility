@@ -1,0 +1,263 @@
+{
+ "items": {
+  "GRU_DT_N|F1|W_E|R1_d0.1": {
+   "event": {
+    "brier_after": 0.0600763164487052,
+    "brier_before": 0.06669932171330435,
+    "ece_after": 0.011033488144378928,
+    "ece_before": 0.021794627422591792,
+    "n_val_event_rows": 820,
+    "platt_a": 1.021504819001422,
+    "platt_b": -0.8213965006602912
+   },
+   "pred_sha256": "afec5b665585a2e5f1264cc2b6ca451f896dcb43359159d869926ff476944cb5",
+   "scope": "fitted on VALIDATION predictions of this exact predictor; development only, optimistic on the same data",
+   "secondary_rules_calibrated_scale_info_only": {
+    "precision_ge_0.8": [
+     0.219233,
+     0.8024691358024691,
+     0.9252669039145908
+    ],
+    "recall_ge_0.8": [
+     0.698098,
+     0.9495798319327731,
+     0.8042704626334519
+    ]
+   },
+   "thresholds": {
+    "argmax_f1": {
+     "calibrated_equivalent": 0.42666,
+     "f1": 0.8820326678765881,
+     "threshold": 0.625939
+    }
+   }
+  },
+  "GRU_DT_N|F2|W_E|R1_d0.1": {
+   "event": {
+    "brier_after": 0.06254328281373966,
+    "brier_before": 0.06590141298747722,
+    "ece_after": 0.01774153020858562,
+    "ece_before": 0.03711906271282493,
+    "n_val_event_rows": 820,
+    "platt_a": 0.9967280217886507,
+    "platt_b": -0.6668674937721858
+   },
+   "pred_sha256": "4c1aedd0eb497d5f79fa3e1efed7b3b7986c60eff79a4ac2414159d429edc323",
+   "scope": "fitted on VALIDATION predictions of this exact predictor; development only, optimistic on the same data",
+   "secondary_rules_calibrated_scale_info_only": {
+    "precision_ge_0.8": [
+     0.159994,
+     0.8012422360248447,
+     0.9181494661921709
+    ],
+    "recall_ge_0.8": [
+     0.711665,
+     0.9414225941422594,
+     0.800711743772242
+    ]
+   },
+   "thresholds": {
+    "argmax_f1": {
+     "calibrated_equivalent": 0.478647,
+     "f1": 0.8933823529411765,
+     "threshold": 0.641829
+    }
+   }
+  },
+  "LSTM_DT_N|F1|W_E|R1_d0.1": {
+   "event": {
+    "brier_after": 0.05803101530326,
+    "brier_before": 0.06350478570892412,
+    "ece_after": 0.008244576326340725,
+    "ece_before": 0.030502454704525568,
+    "n_val_event_rows": 820,
+    "platt_a": 1.0730905549823166,
+    "platt_b": -0.7574223944341506
+   },
+   "pred_sha256": "c814f53a8a037d72e310ebaa6665d8b3b13687d5750c70258f05915da82d22fd",
+   "scope": "fitted on VALIDATION predictions of this exact predictor; development only, optimistic on the same data",
+   "secondary_rules_calibrated_scale_info_only": {
+    "precision_ge_0.8": [
+     0.181045,
+     0.801829268292683,
+     0.9359430604982206
+    ],
+    "recall_ge_0.8": [
+     0.692018,
+     0.9416666666666667,
+     0.8042704626334519
+    ]
+   },
+   "thresholds": {
+    "argmax_f1": {
+     "calibrated_equivalent": 0.335169,
+     "f1": 0.8987566607460036,
+     "threshold": 0.51689
+    }
+   }
+  },
+  "LSTM_DT_N|F2|W_E|R1_d0.1": {
+   "event": {
+    "brier_after": 0.05962599679692769,
+    "brier_before": 0.06527905648576394,
+    "ece_after": 0.007334533967540356,
+    "ece_before": 0.025328908155944872,
+    "n_val_event_rows": 820,
+    "platt_a": 0.9505756473171791,
+    "platt_b": -0.7833824765949887
+   },
+   "pred_sha256": "ed33c371846592f2644c85072c1cf258bceae975da3aab25b0232adaa30dc6c9",
+   "scope": "fitted on VALIDATION predictions of this exact predictor; development only, optimistic on the same data",
+   "secondary_rules_calibrated_scale_info_only": {
+    "precision_ge_0.8": [
+     0.156257,
+     0.8012422360248447,
+     0.9181494661921709
+    ],
+    "recall_ge_0.8": [
+     0.736623,
+     0.9493670886075949,
+     0.800711743772242
+    ]
+   },
+   "thresholds": {
+    "argmax_f1": {
+     "calibrated_equivalent": 0.522104,
+     "f1": 0.8876611418047882,
+     "threshold": 0.714469
+    }
+   }
+  },
+  "RF_DT_N|F1|W_E|R1_d0.1": {
+   "event": {
+    "brier_after": 0.045509569501802835,
+    "brier_before": 0.04708288630280488,
+    "ece_after": 0.012399048680351646,
+    "ece_before": 0.025782145635238254,
+    "n_val_event_rows": 820,
+    "platt_a": 1.3059178494214556,
+    "platt_b": -0.011152190827629267
+   },
+   "pred_sha256": "6bb850b4139525260ce989d3f654d4ed7e349085fe797dcaa84c7d84c433953a",
+   "scope": "fitted on VALIDATION predictions of this exact predictor; development only, optimistic on the same data",
+   "secondary_rules_calibrated_scale_info_only": {
+    "precision_ge_0.8": [
+     0.165312,
+     0.8035714285714286,
+     0.9608540925266904
+    ],
+    "recall_ge_0.8": [
+     0.770735,
+     0.9698275862068966,
+     0.800711743772242
+    ]
+   },
+   "thresholds": {
+    "argmax_f1": {
+     "calibrated_equivalent": 0.387027,
+     "f1": 0.9163763066202091,
+     "threshold": 0.420128
+    }
+   }
+  },
+  "RF_DT_N|F2|W_E|R1_d0.1": {
+   "event": {
+    "brier_after": 0.04712027886138703,
+    "brier_before": 0.048899130497498215,
+    "ece_after": 0.008846149821696184,
+    "ece_before": 0.029034390116511412,
+    "n_val_event_rows": 820,
+    "platt_a": 1.3335713379265821,
+    "platt_b": 0.057234042657407655
+   },
+   "pred_sha256": "bb1bfef08293afbb2f99d9f5c7c7dd414f68020de6b30bb07f4a931c7c1c8c89",
+   "scope": "fitted on VALIDATION predictions of this exact predictor; development only, optimistic on the same data",
+   "secondary_rules_calibrated_scale_info_only": {
+    "precision_ge_0.8": [
+     0.149953,
+     0.8011869436201781,
+     0.9608540925266904
+    ],
+    "recall_ge_0.8": [
+     0.737235,
+     0.9615384615384616,
+     0.800711743772242
+    ]
+   },
+   "thresholds": {
+    "argmax_f1": {
+     "calibrated_equivalent": 0.360614,
+     "f1": 0.9134948096885813,
+     "threshold": 0.384056
+    }
+   }
+  },
+  "XGB_DT_N|F1|W_E|R1_d0.1": {
+   "event": {
+    "brier_after": 0.04791025752588547,
+    "brier_before": 0.048171797426048824,
+    "ece_after": 0.0045643305710824,
+    "ece_before": 0.0173836392520859,
+    "n_val_event_rows": 820,
+    "platt_a": 1.1074708647060145,
+    "platt_b": -0.040870356882138976
+   },
+   "pred_sha256": "6e2b8b8131e0180c8a5d53a996c1f31f4a2a4a6f82108ac252b0fa947e049840",
+   "scope": "fitted on VALIDATION predictions of this exact predictor; development only, optimistic on the same data",
+   "secondary_rules_calibrated_scale_info_only": {
+    "precision_ge_0.8": [
+     0.14092,
+     0.8011869436201781,
+     0.9608540925266904
+    ],
+    "recall_ge_0.8": [
+     0.769027,
+     0.9574468085106383,
+     0.800711743772242
+    ]
+   },
+   "thresholds": {
+    "argmax_f1": {
+     "calibrated_equivalent": 0.521055,
+     "f1": 0.9130434782608695,
+     "threshold": 0.528219
+    }
+   }
+  },
+  "XGB_DT_N|F2|W_E|R1_d0.1": {
+   "event": {
+    "brier_after": 0.04921142073264842,
+    "brier_before": 0.049539504625683864,
+    "ece_after": 0.018946975873163314,
+    "ece_before": 0.013930862279404469,
+    "n_val_event_rows": 820,
+    "platt_a": 1.0641615678828333,
+    "platt_b": -0.1469851356738158
+   },
+   "pred_sha256": "63f935f809abb65016cb81942b3c7bb8651589990e486aaa4c18fbd8436d5d1e",
+   "scope": "fitted on VALIDATION predictions of this exact predictor; development only, optimistic on the same data",
+   "secondary_rules_calibrated_scale_info_only": {
+    "precision_ge_0.8": [
+     0.161377,
+     0.8018018018018018,
+     0.9501779359430605
+    ],
+    "recall_ge_0.8": [
+     0.727867,
+     0.9574468085106383,
+     0.800711743772242
+    ]
+   },
+   "thresholds": {
+    "argmax_f1": {
+     "calibrated_equivalent": 0.37678,
+     "f1": 0.9141856392294221,
+     "threshold": 0.444392
+    }
+   }
+  }
+ },
+ "rule_note": "threshold = raw argmax-F1 threshold of the exact predictor (applied on the RAW probability, as for the originals); Platt reported only",
+ "schema": "e9_ext_calibration_items/v01_candidate",
+ "source_calibration_sha256": "ba2c2b6ceef2b754d2405df9dd1d6c30ce5db2aba191f4360c8e85b0c333b3e0"
+}

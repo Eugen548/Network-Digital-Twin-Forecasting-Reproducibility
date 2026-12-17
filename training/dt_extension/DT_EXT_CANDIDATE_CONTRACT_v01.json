@@ -1,0 +1,130 @@
+{
+ "calibration": {
+  "event": "Platt (platt_fit) + thresholds argmax_F1 (primary), precision>=0.8, recall>=0.8 (secondary) fitted on VALIDATION predictions of the EXACT predictor (per fit; seed 11 = deployment predictor); code reused unchanged from j2_val_stage; no train+val refit; original calibrators/thresholds untouched",
+  "other_tasks": "temperature for neural stage/target as the originals; not for RF/XGB (event only)"
+ },
+ "capacity_information_audit": {
+  "dt_n_observation": "DT-N columns 10 and 11 of the F1 view (and the last two of F2) have identical train std in all four cells (1.0106/1.0122): possible duplicate column; inherited from FROZEN contract, not modified; logged as OI-DX-01",
+  "escalations": {
+   "D-X-01": "capacity-control variants for GRU_DT_N/LSTM_DT_N (twin inputs zeroed, same fin) - 2 families x 2 profiles x 5 seeds = 20 fits, CPU-minutes; NOT executed; requires MasterRecord decision",
+   "D-X-02": "HIST_SUM-equivalent controls for the 4 families (proposed for all families regardless of observed gain; decided before any prospective data); NOT executed"
+  },
+  "hist_sum": "overlaps DT-N (max |r| 0.92, ETAPA8 J4); no HIST_SUM input here; HIST_SUM-equivalent control per family is a proposal only",
+  "neural_params_base_vs_dt": "X1c table: GRU +6.0%..+46.6%, LSTM +11.1%..+47.7% across the 8 candidates x 2 profiles (input layer only); DT effect for neural families is therefore NOT separable from parameter count without a capacity control",
+  "tree_models": "capacity set by HP (n_estimators/depth, rounds/depth), not by input width; features 125->151 (F1) and 65->89 (F2)"
+ },
+ "created_utc": "20261209T173936Z",
+ "information_set": {
+  "causality": "DT-N is the FROZEN causal twin state at cutoff (E7.5 J3/J4: observations after cutoff rejected, twin_valid mask); X1c: all DT-N finite on eligible rows, 0 invalid rows dropped",
+  "excluded": [
+   "static tokens (row-constant; no information for non-relational models; F1 identity is preserved by DT-N asset order)",
+   "HIST_SUM",
+   "DT-Z (CONFOUNDED)",
+   "vprod (SECONDARY)",
+   "GT/label/control/config/run_key/cutoff as feature",
+   "heartbeat"
+  ],
+  "f2": "proxy-restricted slot view (11 cols, no svc_static_count); static context is placebo under F2 and not used here",
+  "frozen_transforms": "reused exactly via e8loader_tv model_batch (frozen/PAPER1_ETAPA75_FROZEN_TRANSFORM_PARAMS_v1.json sha 64ccd50b...); NO additional transform; no new fit of any preprocessing",
+  "same_rows": "RowSet(task, regime, need_twin=True) identical to the paired baseline (verified X1c: n_train 4884 / n_val 820 / 180+30 runs for F1 and F2, R0 and R1_d0.1; row index equality asserted)",
+  "sequential": "per-step input = [x_t (F_profile) || g] with g = flatten(DT-N view) || twin_global broadcast to every step => F1 fin 25->51, F2 fin 13->37; same GRUNet/LSTM class, heads and loss as the baselines (no new architecture code)",
+  "tabular": "X_flat (FROZEN-z telemetry [T x F_profile] flattened: F1 125, F2 65) concat flatten(DT-N view per profile: F1 asset view 2x12, F2 slot view 2x11, FROZEN z, no log1p) concat twin_global (2) => F1 151, F2 89 features"
+ },
+ "limits": [
+  "validation used for early stopping, calibration and thresholds (optimistic)",
+  "single testbed",
+  "R1 modelled",
+  "DT effect for neural families confounded with capacity unless D-X-01 approved",
+  "testing CLOSED",
+  "ETAPA8 original results unchanged"
+ ],
+ "new_model_ids": {
+  "GRU_DT_N": "no collision with the 554 registry rows: predictor ids GRU_DT_N are new",
+  "LSTM_DT_N": "no collision with the 554 registry rows: predictor ids LSTM_DT_N are new",
+  "RF_DT_N": "no collision with the 554 registry rows: predictor ids RF_DT_N are new",
+  "XGB_DT_N": "no collision with the 554 registry rows: predictor ids XGB_DT_N are new"
+ },
+ "order": "MR-P1-DT-EXT-IMPL-001 rev01",
+ "order_sha256": "56ba6066ce372c15c387baa7003e7238221de8bbea6deedabe474d540ab02e26",
+ "paired_baselines": {
+  "GRU_DT_N": "GRU",
+  "LSTM_DT_N": "LSTM",
+  "RF_DT_N": "RF",
+  "XGB_DT_N": "XGB"
+ },
+ "plan_sha256": "b52030bbf41d6a84df491f95ed3446ddd2e9be88084f8202c4bb7cf879ec2988",
+ "schema": "paper1-dt-ext-candidate-contract-v01",
+ "scope": {
+  "new_event_cells_primary": "4 families x 2 profiles at W_E/R0 = 8 (registry 18 -> 26 for 9 original predictors x 2 profiles)",
+  "out_of_scope": [
+   "W_A",
+   "regimes R1_d0.001/0.5/1.0/2.0",
+   "R2",
+   "testing",
+   "HIST_SUM-equivalent controls",
+   "capacity controls (escalated D-X-01/D-X-02)"
+  ],
+  "profiles": [
+   "F1",
+   "F2"
+  ],
+  "regimes": [
+   "R0",
+   "R1_d0.1"
+  ],
+  "secondary_tasks": "neural families train the original multi-head (event, stage_first, target_abs|target_slot, tte) as the paired baselines do; RF/XGB DT are event-only (not implemented for other tasks; reported as NOT_IMPLEMENTED, no completeness claim)",
+  "task_mandatory": "event",
+  "window": "W_E"
+ },
+ "seed_policy": {
+  "best_seed_selection": "FORBIDDEN",
+  "classical_seed": "the exact seed value of the paired baseline fit (RF/XGB random_state/seed = 11,23,37,53,71) so that DT is the only difference",
+  "deployment_seed": 11,
+  "final_seeds": [
+   11,
+   23,
+   37,
+   53,
+   71
+  ],
+  "neural_seed": "same seeds as baselines (torch.manual_seed(seed), 1 thread, deterministic on same machine)"
+ },
+ "selection": {
+  "candidates": "IDENTICAL candidate lists to the paired baseline (same RandomState offsets: rf +1, xgb +2, GRU +3, LSTM +4, base seed 20261204; caps RF 24, XGB 30, NN 8)",
+  "criterion": {
+   "GRU_DT_N/LSTM_DT_N": "composite = mean over folds of mean(event AUPRC, stage macro-F1 supported, target macro-F1 supported); tie -> fewer params, then cand id (j3_cv/j4_cv logic unchanged)",
+   "RF_DT_N/XGB_DT_N": "mean fold event AUPRC (as original hp_selection), tie -> lower complexity, then cand id"
+  },
+  "cv": "grouped 3-fold on run_key from CV_FOLD_REGISTRY_v01 (sha 2bc888b4...), on TRAINING runs only, W_E/R0 only; HP reused for R1_d0.1 (original policy)",
+  "nn": "AdamW wd 1e-4, batch 256, max 150 epochs, patience 10, early stopping on VALIDATION rows (documented optimistic, as originals), inner split 0.15 seed 7 inside CV",
+  "no_auto_extension_of_grid": true,
+  "xgb_rounds": 300
+ },
+ "sources": {
+  "bundle_j4_s6d1_sha256": "ce15714c4673f985832291d0b37000ce047c9ac7ff7116986ac3a006ee17eb7e",
+  "calibration_registry_sha256": "61e3fd774e3e62c4e960ffb24b8ef34fdf6abfbc35321e7090fb85a5a7f8f83c",
+  "evidence_note": "X1a-c contain no performance metric: only hashes, shapes, timing, determinism, capacity",
+  "fold_registry_sha256": "2bc888b4bbe7f92ce4c3e0002a4db4ff4337bc35833df950b4eec24eb13d50d2",
+  "model_registry_sha256": "eb394434e933191a3886e5a50f6fd75bc2c7db119e3f6ff79ea8eea1c2f07514",
+  "protocol_v01_4a_sha256": "6fd537de0cb4de6d3c6fd3da959aafca96219bf6579ca34fb1b1e5199a93d5fd",
+  "trainval_allowlist_sha256": "e4f5eaffd536191068ae712339a7f6dcf0fbecbaa6bb6e23f95397a947dcebc7",
+  "x1a_outbox_sha256": "aceed494ea2ce5408cb034f96a749449e9d80f3fb02d334deed18b4a3e261d8a",
+  "x1b_outbox_sha256": "15b496402ea6ae63d59fb6d542755dbe01110c76f3d7dcc80c15fa70db4a34a5",
+  "x1c_outbox_sha256": "dd04ff4fcee49e38fd98cdf2e0cf1323bb440f0ed48853a9a70c585d5edbdd60"
+ },
+ "status": "CANDIDATE_PRE_RESULTS",
+ "validation_comparison_plan": {
+  "metrics": [
+   "AUPRC",
+   "AUROC",
+   "F1/precision/recall at argmax_F1",
+   "Brier",
+   "ECE",
+   "secondary tasks where applicable",
+   "latency",
+   "resources"
+  ],
+  "pairs": "RF_DT_N-RF, XGB_DT_N-XGB, GRU_DT_N-GRU, LSTM_DT_N-LSTM per profile on identical rows and masks (FULL, twin_valid); baselines = conserved authentic predictions (X1c: RF/XGB reproduced bit-exact 4/4; neural by hash-verified conserved files) - no baseline refit",
+  "status": "development, optimistic; descriptive/exploratory statistics only; unfavorable results retained; no superiority claim"
+ }
+}

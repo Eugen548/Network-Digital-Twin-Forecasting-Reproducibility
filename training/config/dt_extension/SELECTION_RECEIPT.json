@@ -1,0 +1,21 @@
+{
+ "cv_results_sha256": "70ffe855c0a1266b46bb4e541bdec155de5fd62432f5c83cf5176cad2d8d78f2",
+ "hp_selection_sha256": "9880eefd9f0f8304a504a044d16579e53c736f5db9c5ebbae9dfcbeeb6a58cc2",
+ "n_cv_executed": 420,
+ "n_cv_ok": 420,
+ "n_cv_planned": 420,
+ "selected": {
+  "GRU_DT_N|F1": "gru04",
+  "GRU_DT_N|F2": "gru04",
+  "LSTM_DT_N|F1": "lstm04",
+  "LSTM_DT_N|F2": "lstm01",
+  "RF_DT_N|F1": "rf03",
+  "RF_DT_N|F2": "rf03",
+  "XGB_DT_N|F1": "xgb06",
+  "XGB_DT_N|F2": "xgb14"
+ },
+ "statement": "selection fixed from TRAINING-only CV; no validation fit has run at this point",
+ "stopped": null,
+ "utc": "20261209T180144Z",
+ "validation_fits_started": false
+}

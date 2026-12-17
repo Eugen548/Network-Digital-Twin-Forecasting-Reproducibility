@@ -1,0 +1,19 @@
+{
+ "mode": "CONFIRMATORY",
+ "cells": [
+  "<26 ids>"
+ ],
+ "warmup_s": 60,
+ "B": 2000,
+ "captured_population": "<CAPTURED_POPULATION_B0.json: cele 30 de run_id B0 RUN_CAPTURED/acceptate>",
+ "runs": [
+  {
+   "run_id": "B0_01",
+   "exec_id": "<id execuție X41, ca în MANIFEST.sha256 (./runs/<exec_id>/...)>",
+   "ledger": "<.../vm_out/ctl_VM200/ledger_run.jsonl (verificat de poartă)>",
+   "results": "<.../vm_out/ctl_VM200/results_run.jsonl — în același director cu ledgerul>",
+   "run_result": "<.../RUN_RESULT.json>",
+   "r2_status": "R2_COMPLETE|R2_EDGE_MISS"
+  }
+ ]
+}

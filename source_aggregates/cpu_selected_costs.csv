@@ -1,0 +1,103 @@
+entity,profile,metric,value,unit,status,attribution_level
+"hw01 (host, whole machine)",C1,cpu_util_median,1.01,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C1,cpu_util_max_interval,3.8,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C1,mem_available_min,471.6,GiB,MEASURED,host_level
+"hw01 (host, whole machine)",C2,cpu_util_median,0.98,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C2,cpu_util_max_interval,5.69,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C2,mem_available_min,471.7,GiB,MEASURED,host_level
+"hw01 (host, whole machine)",C3,cpu_util_median,1.11,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C3,cpu_util_max_interval,4.33,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C3,mem_available_min,470.8,GiB,MEASURED,host_level
+"hw01 (host, whole machine)",C4,cpu_util_median,1.04,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C4,cpu_util_max_interval,5.44,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C4,mem_available_min,470.6,GiB,MEASURED,host_level
+"hw01 (host, whole machine)",C5,cpu_util_median,0.88,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C5,cpu_util_max_interval,4.22,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C5,mem_available_min,471.4,GiB,MEASURED,host_level
+"hw01 (host, whole machine)",C6,cpu_util_median,0.9,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C6,cpu_util_max_interval,6.63,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",C6,mem_available_min,470.2,GiB,MEASURED,host_level
+"hw01 (host, whole machine)",B0,cpu_util_median,0.67,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",B0,cpu_util_max_interval,3.55,% of host CPU,MEASURED,host_level
+"hw01 (host, whole machine)",B0,mem_available_min,471.1,GiB,MEASURED,host_level
+Digital Twin update (twin VM220) processing,ALL,per_cutoff_p50,0.065,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,ALL,per_cutoff_p95,0.323,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,ALL,per_cutoff_p99,0.58,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,ALL,per_cutoff_max,2.212,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,ALL,per_cutoff_p50,1.309,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,ALL,per_cutoff_p95,1.865,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,ALL,per_cutoff_p99,2.66,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,ALL,per_cutoff_max,5.424,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C1,per_cutoff_p50,0.052,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C1,per_cutoff_p95,0.64,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C1,per_cutoff_p99,0.799,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C1,per_cutoff_max,1.222,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C1,per_cutoff_p50,1.271,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C1,per_cutoff_p95,2.794,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C1,per_cutoff_p99,3.938,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C1,per_cutoff_max,4.893,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C2,per_cutoff_p50,0.059,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C2,per_cutoff_p95,0.562,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C2,per_cutoff_p99,0.777,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C2,per_cutoff_max,1.785,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C2,per_cutoff_p50,1.299,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C2,per_cutoff_p95,2.382,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C2,per_cutoff_p99,3.952,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C2,per_cutoff_max,5.149,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C3,per_cutoff_p50,0.056,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C3,per_cutoff_p95,0.552,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C3,per_cutoff_p99,0.878,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C3,per_cutoff_max,1.469,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C3,per_cutoff_p50,1.267,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C3,per_cutoff_p95,2.396,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C3,per_cutoff_p99,3.711,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C3,per_cutoff_max,4.75,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C4,per_cutoff_p50,0.071,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C4,per_cutoff_p95,0.519,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C4,per_cutoff_p99,0.91,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C4,per_cutoff_max,2.101,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C4,per_cutoff_p50,1.335,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C4,per_cutoff_p95,2.353,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C4,per_cutoff_p99,3.782,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C4,per_cutoff_max,5.424,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C5,per_cutoff_p50,0.055,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C5,per_cutoff_p95,0.107,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C5,per_cutoff_p99,0.385,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C5,per_cutoff_max,0.884,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C5,per_cutoff_p50,1.255,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C5,per_cutoff_p95,1.57,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C5,per_cutoff_p99,2.357,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C5,per_cutoff_max,5.158,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C6,per_cutoff_p50,0.069,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C6,per_cutoff_p95,0.368,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C6,per_cutoff_p99,0.553,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,C6,per_cutoff_max,2.212,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C6,per_cutoff_p50,1.303,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C6,per_cutoff_p95,2.009,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C6,per_cutoff_p99,2.506,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,C6,per_cutoff_max,4.722,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,B0,per_cutoff_p50,0.076,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,B0,per_cutoff_p95,0.303,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,B0,per_cutoff_p99,0.356,ms,MEASURED,stage_level
+Digital Twin update (twin VM220) processing,B0,per_cutoff_max,2.113,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,B0,per_cutoff_p50,1.332,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,B0,per_cutoff_p95,1.79,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,B0,per_cutoff_p99,2.015,ms,MEASURED,stage_level
+Digital Twin update round trip from ingest,B0,per_cutoff_max,4.489,ms,MEASURED,stage_level
+J7 all 6 processes,C1,cpu_time_sum_all_runs,0.363,CPU-h,MEASURED,run_level
+J7 all 6 processes,C2,cpu_time_sum_all_runs,0.622,CPU-h,MEASURED,run_level
+J7 all 6 processes,C3,cpu_time_sum_all_runs,0.764,CPU-h,MEASURED,run_level
+J7 all 6 processes,C4,cpu_time_sum_all_runs,1.041,CPU-h,MEASURED,run_level
+J7 all 6 processes,C5,cpu_time_sum_all_runs,1.328,CPU-h,MEASURED,run_level
+J7 all 6 processes,C6,cpu_time_sum_all_runs,1.613,CPU-h,MEASURED,run_level
+J7 all 6 processes,B0,cpu_time_sum_all_runs,6.515,CPU-h,MEASURED,run_level
+J7 all 6 processes,C1-C6+B0,cpu_time_sum_all_runs,12.246,CPU-h,MEASURED,run_level
+hardware,-,hw01 MemTotal,503.7,GiB,MEASURED,host_level
+TF_noDT (ETAPA8_J3 val_final fits),F1,fit_n_params,70093.0,parameters,MEASURED,model_level
+TF_noDT (ETAPA8_J3 val_final fits),F1,fit_cpu_s,35.04,CPU-s,MEASURED,model_level
+TF_noDT (ETAPA8_J3 val_final fits),F2,fit_n_params,18285.0,parameters,MEASURED,model_level
+TF_noDT (ETAPA8_J3 val_final fits),F2,fit_cpu_s,22.38,CPU-s,MEASURED,model_level
+M4 (ETAPA8_J4 val_final fits),F1,fit_n_params,72589,parameters,MEASURED,model_level
+M4 (ETAPA8_J4 val_final fits),F1,fit_cpu_s,308.931,CPU-s,MEASURED,model_level
+M4 (ETAPA8_J4 val_final fits),F2,fit_n_params,70925,parameters,MEASURED,model_level
+M4 (ETAPA8_J4 val_final fits),F2,fit_cpu_s,336.409,CPU-s,MEASURED,model_level

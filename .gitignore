@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+rebuilt_tables/
+rebuilt_figures/
+offline_*/
+*.tgz
+*.tar
+*.npz
+*.npy
+*.pt
+*.joblib

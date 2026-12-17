@@ -1,0 +1,37 @@
+{
+  "$id": "e9r2/GT/v01",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "never readable by adapter/Twin/inference processes",
+  "properties": {
+    "evaluator_only": {
+      "const": true
+    },
+    "event": {
+      "enum": [
+        "F1",
+        "F2"
+      ]
+    },
+    "gt_time_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "opaque_run_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "e9r2.gt_evaluator_only/1"
+    }
+  },
+  "required": [
+    "schema_version",
+    "opaque_run_id",
+    "event",
+    "gt_time_ns",
+    "evaluator_only"
+  ],
+  "title": "GT",
+  "type": "object"
+}

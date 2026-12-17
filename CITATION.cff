@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these research artifacts, please cite the versioned release and the associated manuscript when available."
+title: "Evaluating a Network Digital Twin for Multi-Stage Cyberattack Forecasting: Predictive Gains and Operational Trade-Offs"
+type: software
+authors:
+  - family-names: Bucur
+    given-names: Cătălin-Eugen
+    orcid: "https://orcid.org/0009-0001-9379-9565"
+  - family-names: Robe-Voinea
+    given-names: Elena-Grațiela
+    orcid: "https://orcid.org/0000-0002-4341-4268"
+  - family-names: Crihan
+    given-names: Georgiana
+    orcid: "https://orcid.org/0000-0003-4981-6484"
+  - family-names: Leu
+    given-names: Claudia-Gabriela
+version: 0.1.0-rc.1

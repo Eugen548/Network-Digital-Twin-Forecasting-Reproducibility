@@ -1,0 +1,26 @@
+[
+  {
+    "file": "PROSPECTIVE_NUMERICAL_REPRODUCTION_CANDIDATE.tgz",
+    "bytes": 49631439,
+    "sha256": "f306547818419d543d0595da6cb352d9fa103d958f3d67a738ad158764ffff7b",
+    "public_distribution_approved": false
+  },
+  {
+    "file": "SELECTED_MODEL_WEIGHTS_REVIEW_v01.tgz",
+    "bytes": 15920341,
+    "sha256": "d50fa9d8faf3276a97ea9cf55480d3a117ab404241f99045bacfa914ab4607fe",
+    "public_distribution_approved": false
+  },
+  {
+    "file": "FINAL_TRAINING_AUXILIARY_REFERENCE_20261217T141152Z.tgz",
+    "bytes": 1442498,
+    "sha256": "646b39c618afbb545682611dd6108f4dc0d95061af3da2ff5dfc9f79184524bc",
+    "public_distribution_approved": false
+  },
+  {
+    "file": "trainval_dev_v1.tar",
+    "bytes": 112834560,
+    "sha256": "fb6a2a516c2d3f1e167ec6bcd3778478fc5731e8f81bb4327a55ac7b622e6a94",
+    "public_distribution_approved": false
+  }
+]

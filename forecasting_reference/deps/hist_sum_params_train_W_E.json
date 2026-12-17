@@ -1,0 +1,104 @@
+{
+ "columns": [
+  {
+   "constant": false,
+   "max_raw": 894.9999999999999,
+   "mean_log1p": "4.907032569804933",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "pkt_count",
+   "std_log1p": "1.1140043761741307"
+  },
+  {
+   "constant": false,
+   "max_raw": 132.99999999999997,
+   "mean_log1p": "2.3169188856595007",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "tcp_syn",
+   "std_log1p": "1.3502954075840532"
+  },
+  {
+   "constant": false,
+   "max_raw": 82.99999999999997,
+   "mean_log1p": "2.2409300406627417",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "tcp_synack",
+   "std_log1p": "1.2471076942914585"
+  },
+  {
+   "constant": false,
+   "max_raw": 84.99999999999997,
+   "mean_log1p": "1.185912686201199",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "tcp_rst",
+   "std_log1p": "1.3611677147920538"
+  },
+  {
+   "constant": false,
+   "max_raw": 157.0,
+   "mean_log1p": "2.765256695293017",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "tcp_fin",
+   "std_log1p": "1.362007611933838"
+  },
+  {
+   "constant": false,
+   "max_raw": 311.00000000000006,
+   "mean_log1p": "3.8283204513963387",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "tcp_psh",
+   "std_log1p": "0.9461078681097166"
+  },
+  {
+   "constant": false,
+   "max_raw": 132.99999999999997,
+   "mean_log1p": "2.326501967077692",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "new_flows",
+   "std_log1p": "1.3503805297770497"
+  },
+  {
+   "constant": false,
+   "max_raw": 52.00000000000001,
+   "mean_log1p": "0.6038975776985676",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "failed_conn",
+   "std_log1p": "1.22785922659222"
+  },
+  {
+   "constant": false,
+   "max_raw": 6.0,
+   "mean_log1p": "1.4252320032888637",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "uniq_src",
+   "std_log1p": "0.3307219728090415"
+  },
+  {
+   "constant": false,
+   "max_raw": 6.0,
+   "mean_log1p": "1.4252320032888637",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "uniq_dst",
+   "std_log1p": "0.3307219728090415"
+  },
+  {
+   "constant": false,
+   "max_raw": 11.0,
+   "mean_log1p": "1.3808549647377517",
+   "min_raw": 0.0,
+   "n": 5514,
+   "name": "uniq_dst_port",
+   "std_log1p": "0.6109433086912747"
+  }
+ ],
+ "transform": "log1p then (x-mean)/std; fitted on TRAINING primary rows (O_PRIM, twin_valid, regime R1_d0.1), frozen; apply to all regimes"
+}

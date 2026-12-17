@@ -1,0 +1,25 @@
+{
+  "auxiliary_files_verified": 354,
+  "classical_prediction_files": 346,
+  "dt_extension_dependency_archive_sha256": "ce15714c4673f985832291d0b37000ce047c9ac7ff7116986ac3a006ee17eb7e",
+  "dt_extension_original_vm_workdir": "not recovered in checked location; no direct readback claimed",
+  "dt_extension_source_archive_sha256": "8e1c70f833d97e9d413742493b4977cad91d4471121b3b8c79b9930bb7ffb103",
+  "historical_package_check_sha256": "495b0e9796e26f520dbbdc8c0390c4739890552ee1cc86137e386510ac06798a",
+  "historical_package_check_source": "operator terminal receipt G09.5; six members OK, manifest pin matches",
+  "public_release_approved": false,
+  "selected_model_hash_matches": 24,
+  "selected_weight_deserialization_performed": false,
+  "testing_access": false,
+  "training_code_pins": {
+    "training/dt_extension/DT_EXT_CANDIDATE_CONTRACT_v01.json": "a2075908672ce10ed3bc28ffc88b1a11db55c62df4bec7fb390d1791bfd4cbaa",
+    "training/dt_extension/DT_EXT_FIT_PLAN_v01b.json": "602f0e4023b61d8998a4c4781677b0c66e4786b83ec785aa2268c5505cdbf541",
+    "training/dt_extension/x2_run.py": "1e9110fea145a40b7b2d8801f920f1a6f4ab1b43f394470bc211be6e41c8718a",
+    "training/neural/tools/j3_cv.py": "2965364ce7b416f7cee93b7d915db8c19e50dfcf265e1c36db357221a10155ed",
+    "training/neural/tools/j3_val.py": "9770e2167cd1a2067a61a057490669dc0271e6c3cb170f2c8c51269705213b66",
+    "training/transformer/tools/j4_cv.py": "22a948d67e380c751f733f4919bba39f2da84840a3b36b56764a8b90a325f162",
+    "training/transformer/tools/j4_val.py": "8fa5cc0220c48384387722b21c94ecdca7f6ec91b70e2ca8579a4656de2d25fa"
+  },
+  "training_rerun": false,
+  "transformer_archive_members_identical": 57,
+  "transformer_executed_archive_sha256": "9751564a9cea750f01842beaba08ac46e45c2d46cc0173515a04fadad4b2dc83"
+}

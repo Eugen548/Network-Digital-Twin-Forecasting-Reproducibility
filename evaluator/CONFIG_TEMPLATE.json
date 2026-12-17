@@ -1,0 +1,46 @@
+{
+ "mode": "CONFIRMATORY",
+ "j4_stats": "vendor/j4_stats.py",
+ "pins": {
+  "j4_stats_sha256": "c25c846622638da91902bff2f5d5de5288ef1b7df8dd366b32808fa9adebf4d8",
+  "registry_cells": [
+   "<the 26 live cell identifiers, from the registry pinned 1230b285...>"
+  ]
+ },
+ "cutoff_domain": "hw01_ref",
+ "admitted_population": "<ADMITTED_POPULATION_C1_C6.json: lista {run_id, configuration} a celor 180 de rulări ADMITTED>",
+ "B_ci": 2000,
+ "run_sensitivity": true,
+ "extended": true,
+ "runs": [
+  {
+   "run_id": "...",
+   "configuration": "C1..C6",
+   "results": "<.../results_run.jsonl>",
+   "run_result": "<.../RUN_RESULT.json>",
+   "resources": "<.../hw01_resource_samples.jsonl>",
+   "node_stats": {
+    "ctl": "<...>",
+    "modelA": "<...>",
+    "modelB": "<...>"
+   },
+   "gt": "<ground_truth JSONL timestamp_ns/stage/target>",
+   "gt_clock": {
+    "source_domain": "<domeniu sursă GT>",
+    "dest_domain": "hw01_ref",
+    "file_domain": "source|dest",
+    "shift_ns": "<int, aplicat o singură dată>",
+    "bound_ns": "<int < tau=250000000>",
+    "basis": "<referință la contractul/arhiva de mapare; obligatoriu și pentru shift 0>"
+   },
+   "grid": {
+    "k0": 0,
+    "k1": 0,
+    "missing_k": []
+   },
+   "r2_status": "R2_COMPLETE|R2_EDGE_MISS",
+   "companion": "v1|v2"
+  }
+ ],
+ "NOTE": "șablon; câmpurile gt_shift_ns/gt_bound_ns/allow_nonstandard_design sunt REFUZATE în mod CONFIRMATORY; 'mode':'SYNTHETIC_TEST' doar pentru teste, rezultatul marcat confirmatory_valid=false"
+}

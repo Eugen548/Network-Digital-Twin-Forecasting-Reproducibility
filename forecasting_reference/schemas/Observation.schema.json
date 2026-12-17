@@ -1,0 +1,102 @@
+{
+  "$id": "e9r2/Observation/v01",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "availability_time_ns >= event_time_ns; no GT/label/phase fields permitted (additionalProperties=false)",
+  "properties": {
+    "availability_time_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "dport": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "dst": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "event_time_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "flags": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "ip_len": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "packet",
+        "sensor_ready",
+        "sensor_gap"
+      ]
+    },
+    "l4_payload_len": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "obs_id": {
+      "type": "string"
+    },
+    "opaque_run_id": {
+      "description": "opaque, lifecycle only; carries no scenario/phase/GT",
+      "type": "string"
+    },
+    "proto": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "schema_version": {
+      "const": "e9r2.observation/1"
+    },
+    "sensor_id": {
+      "type": "string"
+    },
+    "sport": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "src": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "uncertainty_upper_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "obs_id",
+    "sensor_id",
+    "opaque_run_id",
+    "event_time_ns",
+    "availability_time_ns",
+    "kind"
+  ],
+  "title": "Observation",
+  "type": "object"
+}

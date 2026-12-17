@@ -1,0 +1,27 @@
+{
+  "evaluation": {
+    "source_archive": "paper1_j7_final_evidence_20261214.tgz",
+    "sha256": "7c12c3ea9843158785af7fcfe11e40db85de52ac1367bbda120ff53f8455b7cc",
+    "manifest_entries_verified": 45
+  },
+  "evaluator": {
+    "source_archive": "j7_eval_v04.tgz",
+    "sha256": "58418aa838f8135a9caa79146fb3c05a48f457dbe2ac7ac734d2fa73dd772cd8",
+    "manifest_entries_verified": 26
+  },
+  "benign": {
+    "source_archive": "paper1_post_etapa9_B_false_alarm_diagnostic_20261215.tgz",
+    "sha256": "7fe203721187c51c0e8e73ca434833068899f6416d8ffacef9f04b28664dec27",
+    "manifest_entries_verified": 15
+  },
+  "cpu": {
+    "source_archive": "paper1_cpu_evidence_consolidation_final_20261215.tgz",
+    "sha256": "89b708ba73bafc7dee10e7c55136accdb1298fead18ad2d23374fe5cec8b6abf",
+    "manifest_entries_verified": 7
+  },
+  "ids": {
+    "source_archive": "paper1_post_etapa9_A_suricata_retrospective_20261215.tgz",
+    "sha256": "f9df77d38ba683bcbc71643e453cf107b7f8b3be8712d5aafbe8731ff83fa317",
+    "manifest_entries_verified": 11
+  }
+}

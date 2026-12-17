@@ -1,0 +1,65 @@
+{
+  "$id": "e9r2/FeatureSnapshot/v01",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "dtn": {
+      "description": "[2][14] original; F1 asset view 2x12 idx [0..9,12,13], F2 slot view 2x11 idx [1..9,12,13]",
+      "type": "array"
+    },
+    "feature_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "glob": {
+      "description": "(fresh_age_s, peers_total_seen)",
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "type": "array"
+    },
+    "hist_sum": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 11,
+      "minItems": 11,
+      "type": "array"
+    },
+    "profile": {
+      "enum": [
+        "F1",
+        "F2"
+      ]
+    },
+    "schema_version": {
+      "const": "e9r2.feature_snapshot/1"
+    },
+    "snapshot_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "static_context_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "x_seq": {
+      "description": "[5][25] (F1) or [5][13] (F2), raw (pre-transform); NaN not allowed in FULL rows",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "snapshot_sha256",
+    "profile",
+    "x_seq",
+    "hist_sum",
+    "dtn",
+    "glob",
+    "feature_sha256"
+  ],
+  "title": "FeatureSnapshot",
+  "type": "object"
+}

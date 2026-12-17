@@ -1,0 +1,99 @@
+{
+  "$id": "e9r2/CutoffSnapshot/v01",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "invariant: max_availability_ns<=cutoff_ns, max_event_ns<=cutoff_ns, max_uncertainty_upper_ns<=cutoff_ns; immutable after emission",
+  "properties": {
+    "bin_mask": {
+      "items": {
+        "enum": [
+          0,
+          1
+        ]
+      },
+      "maxItems": 5,
+      "minItems": 5,
+      "type": "array"
+    },
+    "bin_s": {
+      "const": 1
+    },
+    "cutoff_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "history_s": {
+      "const": 5
+    },
+    "horizon_s": {
+      "const": 5
+    },
+    "max_availability_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "max_event_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "max_uncertainty_upper_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "n_obs_included": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "obs_class": {
+      "enum": [
+        "FULL",
+        "PARTIAL",
+        "UNOBSERVED"
+      ]
+    },
+    "opaque_run_id": {
+      "type": "string"
+    },
+    "prov_chain_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "e9r2.cutoff_snapshot/1"
+    },
+    "snapshot_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "stride_s": {
+      "const": 1
+    },
+    "t0_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "window": {
+      "const": "W_E"
+    }
+  },
+  "required": [
+    "schema_version",
+    "opaque_run_id",
+    "cutoff_ns",
+    "t0_ns",
+    "window",
+    "obs_class",
+    "bin_mask",
+    "max_availability_ns",
+    "max_event_ns",
+    "prov_chain_sha256",
+    "snapshot_sha256"
+  ],
+  "title": "CutoffSnapshot",
+  "type": "object"
+}

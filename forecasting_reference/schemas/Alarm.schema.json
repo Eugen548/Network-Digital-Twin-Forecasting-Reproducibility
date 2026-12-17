@@ -1,0 +1,54 @@
+{
+  "$id": "e9r2/Alarm/v01",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "alarm_key": {
+      "type": "string"
+    },
+    "commit_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "cutoff_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "event": {
+      "enum": [
+        "F1",
+        "F2"
+      ]
+    },
+    "model_id": {
+      "type": "string"
+    },
+    "opaque_run_id": {
+      "type": "string"
+    },
+    "persisted_before_event": {
+      "const": true,
+      "description": "alarm must be persisted (ledger commit) before GT evaluation"
+    },
+    "prediction_key": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "e9r2.alarm/1"
+    }
+  },
+  "required": [
+    "schema_version",
+    "alarm_key",
+    "prediction_key",
+    "opaque_run_id",
+    "model_id",
+    "event",
+    "cutoff_ns",
+    "commit_ns"
+  ],
+  "title": "Alarm",
+  "type": "object"
+}

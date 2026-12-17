@@ -1,0 +1,1580 @@
+{
+  "mode": "CONFIRMATORY",
+  "confirmatory_valid": true,
+  "n_runs": 30,
+  "cells": {
+    "B_SCHED_OBS|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "decision": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      }
+    },
+    "B_SCHED_OBS|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "decision": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      }
+    },
+    "GRU_DT_N|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2138,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          279.73770491803276,
+          281.1803278688525
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 280.39344262295083,
+        "per_run_episodes_per_hour": {
+          "max": 287.2131147540984,
+          "median": 279.344262295082,
+          "min": 279.344262295082
+        },
+        "positive_cutoffs": 10181,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2138,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          279.73770491803276,
+          281.1803278688525
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 280.39344262295083,
+        "per_run_episodes_per_hour": {
+          "max": 287.2131147540984,
+          "median": 279.344262295082,
+          "min": 279.344262295082
+        },
+        "positive_cutoffs": 10181,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      },
+      "recall_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      }
+    },
+    "GRU_DT_N|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2100,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          275.40983606557376,
+          275.40983606557376
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 275.40983606557376,
+        "per_run_episodes_per_hour": {
+          "max": 275.4098360655738,
+          "median": 275.4098360655738,
+          "min": 275.4098360655738
+        },
+        "positive_cutoffs": 10190,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2100,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          275.40983606557376,
+          275.40983606557376
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 275.40983606557376,
+        "per_run_episodes_per_hour": {
+          "max": 275.4098360655738,
+          "median": 275.4098360655738,
+          "min": 275.4098360655738
+        },
+        "positive_cutoffs": 10190,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      },
+      "recall_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      }
+    },
+    "GRU|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1920,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          251.80327868852459,
+          251.80327868852459
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 251.80327868852459,
+        "per_run_episodes_per_hour": {
+          "max": 251.8032786885246,
+          "median": 251.8032786885246,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9425,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1920,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          251.80327868852459,
+          251.80327868852459
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 251.80327868852459,
+        "per_run_episodes_per_hour": {
+          "max": 251.8032786885246,
+          "median": 251.8032786885246,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9425,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1936,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          252.85245901639345,
+          255.08196721311475
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 253.9016393442623,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 251.8032786885246,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9523,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1920,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          251.80327868852459,
+          251.80327868852459
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 251.80327868852459,
+        "per_run_episodes_per_hour": {
+          "max": 251.8032786885246,
+          "median": 251.8032786885246,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9452,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "GRU|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1885,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          243.672131147541,
+          250.2295081967213
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 247.21311475409837,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 249.8360655737705,
+          "min": 224.26229508196724
+        },
+        "positive_cutoffs": 8851,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1885,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          243.80327868852459,
+          250.23278688524587
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 247.21311475409837,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 249.8360655737705,
+          "min": 224.26229508196724
+        },
+        "positive_cutoffs": 8851,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1976,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          258.3606557377049,
+          259.672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 259.1475409836066,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9643,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1943,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          253.11475409836066,
+          256.39344262295083
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 254.81967213114754,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 255.7377049180328,
+          "min": 243.9344262295082
+        },
+        "positive_cutoffs": 9496,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "LSTM_DT_N|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2093,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          273.57377049180326,
+          275.27868852459017
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 274.4918032786885,
+        "per_run_episodes_per_hour": {
+          "max": 275.4098360655738,
+          "median": 275.4098360655738,
+          "min": 267.5409836065574
+        },
+        "positive_cutoffs": 9943,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2093,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          273.57377049180326,
+          275.27868852459017
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 274.4918032786885,
+        "per_run_episodes_per_hour": {
+          "max": 275.4098360655738,
+          "median": 275.4098360655738,
+          "min": 267.5409836065574
+        },
+        "positive_cutoffs": 9943,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      },
+      "recall_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      }
+    },
+    "LSTM_DT_N|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2182,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          285.37704918032784,
+          286.95081967213116
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 286.1639344262295,
+        "per_run_episodes_per_hour": {
+          "max": 287.2131147540984,
+          "median": 287.2131147540984,
+          "min": 279.344262295082
+        },
+        "positive_cutoffs": 10208,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2182,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          285.24590163934425,
+          286.8196721311475
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 286.1639344262295,
+        "per_run_episodes_per_hour": {
+          "max": 287.2131147540984,
+          "median": 287.2131147540984,
+          "min": 279.344262295082
+        },
+        "positive_cutoffs": 10208,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      },
+      "recall_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      }
+    },
+    "LSTM|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1923,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          251.80327868852459,
+          252.72131147540983
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 252.19672131147541,
+        "per_run_episodes_per_hour": {
+          "max": 255.7377049180328,
+          "median": 251.8032786885246,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9509,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1923,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          251.80327868852459,
+          252.72131147540983
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 252.19672131147541,
+        "per_run_episodes_per_hour": {
+          "max": 255.7377049180328,
+          "median": 251.8032786885246,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9509,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1976,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          258.3606557377049,
+          259.672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 259.1475409836066,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9599,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1943,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          253.7704918032787,
+          256.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 254.81967213114754,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 255.7377049180328,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9534,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "LSTM|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1976,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          258.3606557377049,
+          259.672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 259.1475409836066,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9639,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1976,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          258.3606557377049,
+          259.672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 259.1475409836066,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9639,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1976,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          258.3606557377049,
+          259.672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 259.1475409836066,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9646,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1976,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          258.3606557377049,
+          259.672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 259.1475409836066,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9646,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "M1|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "decision": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1848,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          236.45901639344262,
+          246.81967213114754
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 242.36065573770492,
+        "per_run_episodes_per_hour": {
+          "max": 251.8032786885246,
+          "median": 247.8688524590164,
+          "min": 192.78688524590166
+        },
+        "positive_cutoffs": 8580,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 301,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          30.950819672131146,
+          48.65573770491803
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 39.47540983606557,
+        "per_run_episodes_per_hour": {
+          "max": 106.22950819672131,
+          "median": 39.34426229508197,
+          "min": 0.0
+        },
+        "positive_cutoffs": 525,
+        "runs_with_zero_episodes": 3
+      }
+    },
+    "M1|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1950,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.29508196721312,
+          257.1803278688525
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 255.7377049180328,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 257.7049180327869,
+          "min": 247.8688524590164
+        },
+        "positive_cutoffs": 9495,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1950,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.1639344262295,
+          257.1803278688525
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 255.7377049180328,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 257.7049180327869,
+          "min": 247.8688524590164
+        },
+        "positive_cutoffs": 9495,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1976,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          258.3606557377049,
+          259.672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 259.1475409836066,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9647,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1949,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.1606557377049,
+          257.04918032786884
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 255.60655737704917,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 255.7377049180328,
+          "min": 247.8688524590164
+        },
+        "positive_cutoffs": 9486,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "M2|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "decision": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 129,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          10.754098360655737,
+          24.65573770491803
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 16.918032786885245,
+        "per_run_episodes_per_hour": {
+          "max": 78.68852459016394,
+          "median": 11.80327868852459,
+          "min": 3.934426229508197
+        },
+        "positive_cutoffs": 205,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      }
+    },
+    "M2|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1962,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          256.1311475409836,
+          258.3639344262295
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 257.3114754098361,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9594,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1962,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          256.0,
+          258.3606557377049
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 257.3114754098361,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9594,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1976,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          258.3606557377049,
+          259.672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 259.1475409836066,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9647,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1967,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          256.91803278688525,
+          258.88524590163934
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 257.9672131147541,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9617,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "M3|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 39,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          4.459016393442623,
+          5.770491803278689
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 5.114754098360656,
+        "per_run_episodes_per_hour": {
+          "max": 7.868852459016394,
+          "median": 3.934426229508197,
+          "min": 3.934426229508197
+        },
+        "positive_cutoffs": 139,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 39,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          4.459016393442623,
+          5.770491803278689
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 5.114754098360656,
+        "per_run_episodes_per_hour": {
+          "max": 7.868852459016394,
+          "median": 3.934426229508197,
+          "min": 3.934426229508197
+        },
+        "positive_cutoffs": 139,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 192,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          24.524590163934427,
+          25.83606557377049
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 25.18032786885246,
+        "per_run_episodes_per_hour": {
+          "max": 27.54098360655738,
+          "median": 23.60655737704918,
+          "min": 23.60655737704918
+        },
+        "positive_cutoffs": 844,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 0,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          0.0,
+          0.0
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 0.0,
+        "per_run_episodes_per_hour": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "positive_cutoffs": 0,
+        "runs_with_zero_episodes": 30
+      }
+    },
+    "M3|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 95,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          10.098360655737705,
+          14.950819672131148
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 12.459016393442623,
+        "per_run_episodes_per_hour": {
+          "max": 27.54098360655738,
+          "median": 11.80327868852459,
+          "min": 3.934426229508197
+        },
+        "positive_cutoffs": 183,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 95,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          10.098360655737705,
+          14.819672131147541
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 12.459016393442623,
+        "per_run_episodes_per_hour": {
+          "max": 27.54098360655738,
+          "median": 11.80327868852459,
+          "min": 3.934426229508197
+        },
+        "positive_cutoffs": 183,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1817,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          234.49180327868854,
+          241.5737704918033
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 238.29508196721312,
+        "per_run_episodes_per_hour": {
+          "max": 251.8032786885246,
+          "median": 240.0,
+          "min": 204.59016393442624
+        },
+        "positive_cutoffs": 7782,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 173,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          19.40983606557377,
+          26.098360655737704
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 22.688524590163933,
+        "per_run_episodes_per_hour": {
+          "max": 43.278688524590166,
+          "median": 23.60655737704918,
+          "min": 7.868852459016394
+        },
+        "positive_cutoffs": 388,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "M4|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2114,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          275.0163934426229,
+          279.344262295082
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 277.24590163934425,
+        "per_run_episodes_per_hour": {
+          "max": 287.2131147540984,
+          "median": 277.3770491803279,
+          "min": 267.5409836065574
+        },
+        "positive_cutoffs": 10198,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2114,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          274.88524590163934,
+          279.4754098360656
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 277.24590163934425,
+        "per_run_episodes_per_hour": {
+          "max": 287.2131147540984,
+          "median": 277.3770491803279,
+          "min": 267.5409836065574
+        },
+        "positive_cutoffs": 10198,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 3871,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          496.65245901639344,
+          518.4262295081967
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 507.672131147541,
+        "per_run_episodes_per_hour": {
+          "max": 550.8196721311476,
+          "median": 515.4098360655738,
+          "min": 428.8524590163935
+        },
+        "positive_cutoffs": 12827,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 2066,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          269.2426229508197,
+          272.5245901639344
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 270.95081967213116,
+        "per_run_episodes_per_hour": {
+          "max": 275.4098360655738,
+          "median": 271.4754098360656,
+          "min": 263.60655737704917
+        },
+        "positive_cutoffs": 10016,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "M4|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2831,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          358.02950819672134,
+          384.26229508196724
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 371.27868852459017,
+        "per_run_episodes_per_hour": {
+          "max": 464.26229508196724,
+          "median": 369.8360655737705,
+          "min": 299.016393442623
+        },
+        "positive_cutoffs": 8044,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2831,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          358.42295081967217,
+          384.39344262295083
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 371.27868852459017,
+        "per_run_episodes_per_hour": {
+          "max": 464.26229508196724,
+          "median": 369.8360655737705,
+          "min": 299.016393442623
+        },
+        "positive_cutoffs": 8044,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 4419,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          578.2295081967213,
+          580.5901639344262
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 579.5409836065573,
+        "per_run_episodes_per_hour": {
+          "max": 582.2950819672132,
+          "median": 580.327868852459,
+          "min": 570.4918032786885
+        },
+        "positive_cutoffs": 16793,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 392,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          43.14754098360656,
+          61.63934426229508
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 51.40983606557377,
+        "per_run_episodes_per_hour": {
+          "max": 145.5737704918033,
+          "median": 43.278688524590166,
+          "min": 35.40983606557377
+        },
+        "positive_cutoffs": 941,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "RF_DT_N|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2104,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          275.5409836065574,
+          276.4590163934426
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 275.9344262295082,
+        "per_run_episodes_per_hour": {
+          "max": 279.344262295082,
+          "median": 275.4098360655738,
+          "min": 275.4098360655738
+        },
+        "positive_cutoffs": 10236,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2104,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          275.5409836065574,
+          276.4590163934426
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 275.9344262295082,
+        "per_run_episodes_per_hour": {
+          "max": 279.344262295082,
+          "median": 275.4098360655738,
+          "min": 275.4098360655738
+        },
+        "positive_cutoffs": 10236,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      },
+      "recall_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      }
+    },
+    "RF_DT_N|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2340,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          306.88524590163934,
+          306.88524590163934
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 306.88524590163934,
+        "per_run_episodes_per_hour": {
+          "max": 306.88524590163934,
+          "median": 306.88524590163934,
+          "min": 306.88524590163934
+        },
+        "positive_cutoffs": 11498,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2340,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          306.88524590163934,
+          306.88524590163934
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 306.88524590163934,
+        "per_run_episodes_per_hour": {
+          "max": 306.88524590163934,
+          "median": 306.88524590163934,
+          "min": 306.88524590163934
+        },
+        "positive_cutoffs": 11498,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      },
+      "recall_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      }
+    },
+    "RF|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.95081967213116,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9503,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.94426229508198,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9503,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.95081967213116,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9593,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.95081967213116,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9503,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "RF|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.95081967213116,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9504,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.94426229508198,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9504,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 2210,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          284.0655737704918,
+          295.60655737704917
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 289.8360655737705,
+        "per_run_episodes_per_hour": {
+          "max": 334.42622950819674,
+          "median": 291.1475409836066,
+          "min": 263.60655737704917
+        },
+        "positive_cutoffs": 10017,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.95081967213116,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9503,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "XGB_DT_N|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1787,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          230.68852459016392,
+          238.81967213114754
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 234.36065573770492,
+        "per_run_episodes_per_hour": {
+          "max": 267.5409836065574,
+          "median": 232.13114754098362,
+          "min": 220.32786885245903
+        },
+        "positive_cutoffs": 5952,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1787,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          230.81967213114754,
+          238.95081967213116
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 234.36065573770492,
+        "per_run_episodes_per_hour": {
+          "max": 267.5409836065574,
+          "median": 232.13114754098362,
+          "min": 220.32786885245903
+        },
+        "positive_cutoffs": 5952,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      },
+      "recall_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      }
+    },
+    "XGB_DT_N|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 2105,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          271.344262295082,
+          280.26229508196724
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 276.0655737704918,
+        "per_run_episodes_per_hour": {
+          "max": 291.1475409836066,
+          "median": 283.27868852459017,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9412,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 2105,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          271.60655737704917,
+          280.39344262295083
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 276.0655737704918,
+        "per_run_episodes_per_hour": {
+          "max": 291.1475409836066,
+          "median": 283.27868852459017,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9412,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      },
+      "recall_ge_0.8": {
+        "rows_eligible": 27450,
+        "rows_unavailable": 27450,
+        "status": "POLICY_UNAVAILABLE"
+      }
+    },
+    "XGB|F1|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 991,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          116.85245901639344,
+          144.91803278688525
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 129.9672131147541,
+        "per_run_episodes_per_hour": {
+          "max": 228.19672131147541,
+          "median": 127.86885245901641,
+          "min": 82.62295081967214
+        },
+        "positive_cutoffs": 2079,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 991,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          116.32459016393443,
+          144.6590163934426
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 129.9672131147541,
+        "per_run_episodes_per_hour": {
+          "max": 228.19672131147541,
+          "median": 127.86885245901641,
+          "min": 82.62295081967214
+        },
+        "positive_cutoffs": 2079,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 1915,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          248.65573770491804,
+          253.50819672131146
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 251.14754098360655,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 251.8032786885246,
+          "min": 236.06557377049182
+        },
+        "positive_cutoffs": 8838,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1430,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          178.36065573770492,
+          196.59016393442624
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 187.54098360655738,
+        "per_run_episodes_per_hour": {
+          "max": 247.8688524590164,
+          "median": 184.91803278688525,
+          "min": 133.7704918032787
+        },
+        "positive_cutoffs": 3885,
+        "runs_with_zero_episodes": 0
+      }
+    },
+    "XGB|F2|event|W_E|R2_from_R1_d0.1|s11": {
+      "argmax_f1": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.95081967213116,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9528,
+        "runs_with_zero_episodes": 0
+      },
+      "decision": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.95081967213116,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9528,
+        "runs_with_zero_episodes": 0
+      },
+      "precision_ge_0.8": {
+        "alarm_episodes": 2008,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          261.6393442622951,
+          265.04918032786884
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 263.344262295082,
+        "per_run_episodes_per_hour": {
+          "max": 271.4754098360656,
+          "median": 263.60655737704917,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9684,
+        "runs_with_zero_episodes": 0
+      },
+      "recall_ge_0.8": {
+        "alarm_episodes": 1954,
+        "ci95_run_bootstrap_ratio_of_sums": [
+          254.95081967213116,
+          257.57377049180326
+        ],
+        "eligible_hours": 7.625,
+        "episodes_per_hour": 256.26229508196724,
+        "per_run_episodes_per_hour": {
+          "max": 259.672131147541,
+          "median": 259.672131147541,
+          "min": 251.8032786885246
+        },
+        "positive_cutoffs": 9526,
+        "runs_with_zero_episodes": 0
+      }
+    }
+  },
+  "exposure_totals": {
+    "coverage": 0.9999635714545918,
+    "miss_cell_opportunities_all": 208,
+    "miss_slots_all": 8,
+    "miss_slots_stable": 1,
+    "predictively_eligible_s": 27450,
+    "stable_expected_s": 27451,
+    "total_s": 29386.44
+  },
+  "j6_total_reconciliation": {
+    "b0_missing_slots": 8,
+    "c16_missing_slots": 19,
+    "concordant": true,
+    "expected": {
+      "miss_cell_opportunities": 702,
+      "slots": 27
+    },
+    "total_miss_cell_opportunities": 702,
+    "total_slots": 27
+  },
+  "x41_reconciliation": {
+    "concordant": true,
+    "edge_miss_runs": 7,
+    "expected": {
+      "edge_miss_runs": 7,
+      "miss_cell_opportunities": 208,
+      "missing_slots": 8,
+      "runs": 30
+    },
+    "miss_cell_opportunities": 208,
+    "missing_slots": 8,
+    "runs": 30
+  }
+}

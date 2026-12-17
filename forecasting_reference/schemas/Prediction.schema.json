@@ -1,0 +1,115 @@
+{
+  "$id": "e9r2/Prediction/v01",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "abstain_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "calibrated_prob": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "calibration_entry_key": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "commit_wall_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "cutoff_ns": {
+      "description": "nanoseconds, integer",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "decision": {
+      "enum": [
+        "ALARM",
+        "NO_ALARM",
+        "ABSTAIN"
+      ]
+    },
+    "event_prob": {
+      "maximum": 1,
+      "minimum": 0,
+      "type": "number"
+    },
+    "family": {
+      "type": "string"
+    },
+    "hazard_logits": {
+      "items": {
+        "type": "number"
+      },
+      "type": "array"
+    },
+    "model_id": {
+      "type": "string"
+    },
+    "prediction_key": {
+      "type": "string"
+    },
+    "profile": {
+      "enum": [
+        "F1",
+        "F2"
+      ]
+    },
+    "schema_version": {
+      "const": "e9r2.prediction/1"
+    },
+    "snapshot_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "stage_probs": {
+      "items": {
+        "type": "number"
+      },
+      "type": "array"
+    },
+    "target_probs": {
+      "items": {
+        "type": "number"
+      },
+      "type": "array"
+    },
+    "task": {
+      "type": "string"
+    },
+    "threshold": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "threshold_entry_key": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "prediction_key",
+    "snapshot_sha256",
+    "model_id",
+    "profile",
+    "task",
+    "decision",
+    "commit_wall_ns",
+    "cutoff_ns"
+  ],
+  "title": "Prediction",
+  "type": "object"
+}

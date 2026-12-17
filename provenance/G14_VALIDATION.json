@@ -1,0 +1,30 @@
+{
+  "status": "TECHNICAL_CANDIDATE_ONLY_RIGHTS_AND_DISCLOSURE_PENDING",
+  "original_private_manifest_entries": 263,
+  "byte_identical_original_files": 236,
+  "withheld_private_path_or_address_files": 19,
+  "other_withheld_or_replaced_files": 8,
+  "python_syntax_files": 173,
+  "synthetic_tests": {
+    "t1": 22,
+    "t02": 39,
+    "t03": 75,
+    "t04": 47
+  },
+  "synthetic_tests_total": 183,
+  "numerical_tables_byte_identical": 7,
+  "figure_regeneration": 2,
+  "AUPRC_point_values_matching_previous_verified_replay": 130,
+  "coverage_blocks_matching_previous_verified_replay": 5,
+  "benign_full_bootstrap_matching_previous_verified_replay": true,
+  "original_confirmatory_gate_rerun": false,
+  "full_portable_bootstrap_run": false,
+  "training_rerun": false,
+  "testing_access": false,
+  "new_experiments": 0,
+  "private_repo_modified": false,
+  "public_release": false,
+  "license_assigned": false,
+  "license_review": "No explicit license/copyright notices found in inspected selected Python source or original source archive license filenames; ownership and third-party rights remain unverified. NumPy and Matplotlib installed separately, not bundled.",
+  "scan_limit": "pattern screening of text and PDF text/metadata is not proof of anonymization or absence of sensitive material; original aliases and numerical run identifiers may remain."
+}
