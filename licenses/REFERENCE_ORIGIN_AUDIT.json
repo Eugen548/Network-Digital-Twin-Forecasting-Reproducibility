@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-17",
+  "source_archive_integrity": "PASS",
+  "byte_matches": 7,
+  "basis": "operator confirmed ownership of original project software and MIT grant; archive trace plus internal source descriptions; no third-party notice identified in these seven files; not independent legal-title verification",
+  "files": [
+    {
+      "path": "evaluator/vendor/j4_stats.py",
+      "source_archive": "j7_eval_v04.tgz",
+      "archive_sha256": "58418aa838f8135a9caa79146fb3c05a48f457dbe2ac7ac734d2fa73dd772cd8",
+      "member": "j7_eval_v04/vendor/j4_stats.py",
+      "sha256": "c25c846622638da91902bff2f5d5de5288ef1b7df8dd366b32808fa9adebf4d8",
+      "match": true,
+      "origin_evidence": "project statistical kernels; internal source attribution in header"
+    },
+    {
+      "path": "forecasting_reference/lib/e9r2/e75v/__init__.py",
+      "source_archive": "FINAL_DEPLOYMENT_REFERENCE_20261217T124053Z.tgz",
+      "archive_sha256": "63f5db58581f04583dcacbe5bee96d3acdb356af1fdf5130276e83f92bc66aa5",
+      "member": "payload/lib/e9r2/e75v/__init__.py",
+      "sha256": "a1dc6d1759ea7199c4868db433b10bb7a476c85de17b9051e45e311bd65bdb03",
+      "match": true,
+      "origin_evidence": "internal E75/E8 namespace shim in pinned deployment"
+    },
+    {
+      "path": "forecasting_reference/lib/e9r2/e8v/e8j2/__init__.py",
+      "source_archive": "FINAL_DEPLOYMENT_REFERENCE_20261217T124053Z.tgz",
+      "archive_sha256": "63f5db58581f04583dcacbe5bee96d3acdb356af1fdf5130276e83f92bc66aa5",
+      "member": "payload/lib/e9r2/e8v/e8j2/__init__.py",
+      "sha256": "11faf0a5fc1fff14bb2bce8fac75607822baa3239054ca0dd9f656a86b7d56de",
+      "match": true,
+      "origin_evidence": "internal E75/E8 namespace shim in pinned deployment"
+    },
+    {
+      "path": "forecasting_reference/lib/e9r2/e8v/e8j4/__init__.py",
+      "source_archive": "FINAL_DEPLOYMENT_REFERENCE_20261217T124053Z.tgz",
+      "archive_sha256": "63f5db58581f04583dcacbe5bee96d3acdb356af1fdf5130276e83f92bc66aa5",
+      "member": "payload/lib/e9r2/e8v/e8j4/__init__.py",
+      "sha256": "11faf0a5fc1fff14bb2bce8fac75607822baa3239054ca0dd9f656a86b7d56de",
+      "match": true,
+      "origin_evidence": "internal E75/E8 namespace shim in pinned deployment"
+    },
+    {
+      "path": "forecasting_reference/lib/e9r2/e8v/e8loader/__init__.py",
+      "source_archive": "FINAL_DEPLOYMENT_REFERENCE_20261217T124053Z.tgz",
+      "archive_sha256": "63f5db58581f04583dcacbe5bee96d3acdb356af1fdf5130276e83f92bc66aa5",
+      "member": "payload/lib/e9r2/e8v/e8loader/__init__.py",
+      "sha256": "3a0222f14ae9564f060105670e6cf8f78b0357f11ce9c7df577b67fd095acbb2",
+      "match": true,
+      "origin_evidence": "internal E75/E8 namespace shim in pinned deployment"
+    },
+    {
+      "path": "forecasting_reference/lib/e9r2/e8v/e8nn/__init__.py",
+      "source_archive": "FINAL_DEPLOYMENT_REFERENCE_20261217T124053Z.tgz",
+      "archive_sha256": "63f5db58581f04583dcacbe5bee96d3acdb356af1fdf5130276e83f92bc66aa5",
+      "member": "payload/lib/e9r2/e8v/e8nn/__init__.py",
+      "sha256": "11faf0a5fc1fff14bb2bce8fac75607822baa3239054ca0dd9f656a86b7d56de",
+      "match": true,
+      "origin_evidence": "internal E75/E8 namespace shim in pinned deployment"
+    },
+    {
+      "path": "training/transformer/vendor/etapa8_j1_v01/src/e8loader/guard.py",
+      "source_archive": "TRANSFORMER_EXECUTED_PACKAGE.tgz",
+      "archive_sha256": "9751564a9cea750f01842beaba08ac46e45c2d46cc0173515a04fadad4b2dc83",
+      "member": "etapa8_j4_s6d1/vendor/etapa8_j1_v01/src/e8loader/guard.py",
+      "sha256": "f4da3f62b6d5f7f6f467025f474339ad621d6ca70601c13934029d06d8a64501",
+      "match": true,
+      "origin_evidence": "internal E8 J1 loader access guard in executed training package"
+    }
+  ]
+}

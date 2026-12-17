@@ -24,4 +24,4 @@ python -B recompute_prospective.py --data /path/to/prospective_numeric --out off
 ```
 This recalculates point AUPRC and coverage across five analysis populations plus the full benign-only episode accounting and bootstrap. It does not rerun the real documentary gate. The optional full command (omit --point-only) invokes the original statistical routines; the complete portable full bootstrap has not been independently run in this staging environment.
 
-See [CODE_REFERENCE.md](CODE_REFERENCE.md) for reproduction boundaries and [LICENSE_STATUS.md](LICENSE_STATUS.md) for the file-scoped license terms and remaining reference-origin checks. The reserved testing split is not distributed.
+See [CODE_REFERENCE.md](CODE_REFERENCE.md) for reproduction boundaries and [LICENSE_STATUS.md](LICENSE_STATUS.md) for the file-scoped license terms and completed seven-file reference-origin check. The reserved testing split is not distributed.
