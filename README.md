@@ -1,0 +1,27 @@
+# Evaluating a Network Digital Twin for Multi-Stage Cyberattack Forecasting: Predictive Gains and Operational Trade-Offs
+
+**Public-distribution candidate — approval pending.** No release has been published for this candidate. The associated Zenodo artifact deposit has reserved DOI `10.5281/zenodo.25339442`; registration and public availability are pending.
+
+This repository contains the numerical reproduction code and selected immutable source references for CPU-only forecasting evaluated on 180 independent prospective attack-bearing runs and 30 benign-only runs, across 26 model/profile cells. It preserves positive and adverse findings. The benign alarm diagnostic and retrospective IDS analysis are not confirmatory model comparisons.
+
+## Reproduce the manuscript evidence
+
+From a fresh checkout, use Python 3.12 and install the pinned numerical dependencies:
+```bash
+sha256sum -c SHA256SUMS
+python -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+python -B rebuild_tables.py --out rebuilt_tables
+diff -r evidence rebuilt_tables
+python -B redraw_figures.py --out rebuilt_figures
+```
+The seven tables are recreated from the archived aggregate results; the logical architecture and operational trade-off figures are regenerated. The temporal contract and paired-contrast PDFs are supplied as static final figures. PDF bytes may vary with rendering environment.
+
+For independent numerical recalculation from the prospective predictions, obtain the separately archived numerical evidence described in [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md), extract to a fresh directory, and run:
+```bash
+python -B recompute_prospective.py --data /path/to/prospective_numeric --out offline_point_check --point-only
+```
+This recalculates point AUPRC and coverage across five analysis populations plus the full benign-only episode accounting and bootstrap. It does not rerun the real documentary gate. The optional full command (omit --point-only) invokes the original statistical routines; the complete portable full bootstrap has not been independently run in this staging environment.
+
+See [CODE_REFERENCE.md](CODE_REFERENCE.md) for reproduction boundaries and [LICENSE_STATUS.md](LICENSE_STATUS.md) for the pending license decisions. The reserved testing split is not distributed.
