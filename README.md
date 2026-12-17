@@ -1,6 +1,6 @@
 # Evaluating a Network Digital Twin for Multi-Stage Cyberattack Forecasting: Predictive Gains and Operational Trade-Offs
 
-**Private release candidate — license policy approved; publication pending.** No release has been published for this candidate. The associated Zenodo artifact deposit has reserved DOI `10.5281/zenodo.25339442`; registration and public availability are pending.
+**Private release candidate — license policy approved; publication pending.** No release has been published for this candidate. The associated Zenodo artifact deposit has reserved DOI [10.5281/zenodo.25339442](https://doi.org/10.5281/zenodo.25339442); registration and public availability are pending.
 
 This repository contains the numerical reproduction code and selected immutable source references for CPU-only forecasting evaluated on 180 independent prospective attack-bearing runs and 30 benign-only runs, across 26 model/profile cells. It preserves positive and adverse findings. The benign alarm diagnostic and retrospective IDS analysis are not confirmatory model comparisons.
 
