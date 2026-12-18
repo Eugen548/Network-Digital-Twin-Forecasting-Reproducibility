@@ -1,6 +1,6 @@
 # Evaluating a Network Digital Twin for Multi-Stage Cyberattack Forecasting: Predictive Gains and Operational Trade-Offs
 
-**Private release candidate — license policy approved; publication pending.** No release has been published for this candidate. The associated Zenodo artifact deposit has reserved DOI [10.5281/zenodo.25339442](https://doi.org/10.5281/zenodo.25339442); registration and public availability are pending.
+**Software artifact version 1.0.0.** The software and aggregate evidence in this repository are separate from the archived numerical inputs and model weights. The associated Zenodo artifact deposit has reserved DOI [10.5281/zenodo.25339442](https://doi.org/10.5281/zenodo.25339442); registration and public availability are pending.
 
 This repository contains the numerical reproduction code and selected immutable source references for CPU-only forecasting evaluated on 180 independent prospective attack-bearing runs and 30 benign-only runs, across 26 model/profile cells. It preserves positive and adverse findings. The benign alarm diagnostic and retrospective IDS analysis are not confirmatory model comparisons.
 
@@ -18,7 +18,7 @@ python -B redraw_figures.py --out rebuilt_figures
 ```
 The seven tables are recreated from the archived aggregate results; the logical architecture and operational trade-off figures are regenerated. The temporal contract and paired-contrast PDFs are supplied as static final figures. PDF bytes may vary with rendering environment.
 
-For independent numerical recalculation from the prospective predictions, obtain the separately archived numerical evidence described in [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md), extract to a fresh directory, and run:
+Once the separate numerical evidence deposit becomes publicly available, obtain the archive described in [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md), extract to a fresh directory, and run:
 ```bash
 python -B recompute_prospective.py --data /path/to/prospective_numeric --out offline_point_check --point-only
 ```
