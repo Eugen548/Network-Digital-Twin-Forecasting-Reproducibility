@@ -6,7 +6,7 @@ This repository contains the numerical reproduction code and selected immutable 
 
 ## Authors
 
-Cătălin-Eugen Bucur; Elena-Grațiela Robe-Voinea; Georgiana Crihan; Claudia-Gabriela Leu; Anamaria Rădoi.
+Cătălin-Eugen Bucur; Anamaria Rădoi; Elena-Grațiela Robe-Voinea; Georgiana Crihan; Claudia-Gabriela Leu.
 
 The original software release [v1.0.0](https://github.com/Eugen548/Network-Digital-Twin-Forecasting-Reproducibility/releases/tag/v1.0.0) is preserved unchanged. The citation metadata on the main branch reflects the updated manuscript and Zenodo author list.
 
