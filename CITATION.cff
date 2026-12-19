@@ -14,5 +14,7 @@ authors:
     orcid: "https://orcid.org/0000-0003-4981-6484"
   - family-names: Leu
     given-names: Claudia-Gabriela
+  - family-names: Rădoi
+    given-names: Anamaria
 repository-code: "https://github.com/Eugen548/Network-Digital-Twin-Forecasting-Reproducibility"
 version: 1.0.0
