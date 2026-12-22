@@ -1,4 +1,4 @@
-"""Reconstruct the seven manuscript tables from accepted aggregate evidence, not from raw acquisitions."""
+"""Reconstruct seven numerical evidence tables and the selected hyperparameters from frozen records, not from raw acquisitions."""
 from pathlib import Path
 import argparse, csv, io, json
 ROOT=Path(__file__).resolve().parent
@@ -73,4 +73,45 @@ for k,v in e['latency_bounded_ms']['all'].items():
  n=int(k[1:]);lat.append(dict(scenario=(n+1)//2,concurrent_benign='Yes' if n%2==0 else 'No',**v))
 emit('table_latency_ms.csv',lat)
 
-print('REBUILT: 7 tables, 26 cells, 38 contrasts')
+# Manuscript Table I: selected candidates from frozen TRAINING-only CV.
+# The seven numerical evidence CSVs above are unchanged in v1.0.1.
+config = ROOT/'training/config'
+registry = {(r['family'], r['profile']): r['model_id']
+            for r in json.loads((ROOT/'provenance/selected_models.json').read_text())}
+assert len(registry) == 24
+paths = {k: 'training/config/'+k+'/hp_selection.json'
+         for k in ('classical','neural','transformer','dt_extension')}
+selections = {k: json.loads((ROOT/p).read_text()) for k,p in paths.items()}
+additional = {'B_SCHED_OBS':'Observed schedule regularities', 'M1':'None',
+              'M2':'Static context', 'M3':'History summaries',
+              'M4':'Static and dynamic context'}
+settings = []
+for m in order:
+ for p in profiles:
+  if m == 'B_SCHED_OBS':
+   settings.append(dict(model=labels[m], profile=profiles[p], additional_information=additional[m],
+                        candidate_id='', selected_hyperparameters_json='{}',
+                        selection_file='', selection_key='', model_id=''))
+   continue
+  if m in ('RF','XGB'):
+   src='classical'; sk=f'{p}|event|{m}'
+   record=selections[src]['selected'][sk]; hp=record['cand']; cid=record['cand_id']
+  elif m.endswith('_DT_N'):
+   src='dt_extension'; sk=f'{m}|{p}'
+   record=selections[src][sk]; hp=record['cand']; cid=record['selected']
+  elif m in ('M2','M3','M4'):
+   src='transformer'; sk=f'{m}|{p}'
+   record=selections[src][sk]; hp=record['hp']; cid=record['selected']
+  else:
+   src='neural'; sk=f'{"TF_noDT" if m == "M1" else m}|{p}'
+   record=selections[src][sk]; hp=record['hp']; cid=record['selected']
+  assert hp['cand_id'] == cid
+  settings.append(dict(model=labels[m], profile=profiles[p],
+                       additional_information=additional.get(m, 'Dynamic state' if m.endswith('_DT_N') else 'None'),
+                       candidate_id=cid,
+                       selected_hyperparameters_json=json.dumps({k:v for k,v in hp.items() if k != 'cand_id'}, sort_keys=True, separators=(',',':')),
+                       selection_file=paths[src], selection_key=sk, model_id=registry[m,p]))
+assert len(settings) == 26 and sum(bool(r['model_id']) for r in settings) == 24
+emit('table_selected_hyperparameters.csv', settings)
+
+print('REBUILT: 7 numerical tables + 1 selected-hyperparameter table, 26 cells, 38 contrasts')
