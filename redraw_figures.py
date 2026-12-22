@@ -1,8 +1,9 @@
-"""Regenerate the two final manuscript schematics and the operational trade-off figure.
+"""Regenerate all four manuscript figures from the frozen schematic and CSV evidence.
 
-Recreates the logical architecture and primary temporal contract from the
-manuscript, retaining original scope and parameters. No experimental data
-are changed. Usage: python redraw_figures.py --out OUTPUT_DIRECTORY
+Usage: python redraw_figures.py --out OUTPUT_DIRECTORY
+The output directory must not already exist. Archived PDFs are not overwritten.
+PDF metadata and rendering details may differ from the canonical archived assets.
+No confidence intervals, adjusted p-values, models or experiments are recomputed.
 """
 from pathlib import Path
 import argparse
@@ -156,6 +157,89 @@ f.savefig(out/'fig2_time_contract.pdf',metadata={'Title':'Schematic temporal con
 plt.close(f)
 
 
+# FIGURE 3. Frozen paired AUPRC differences and nominal intervals.
+# Historical filename retained to match the manuscript.
+ROOT = Path(__file__).resolve().parent
+PRIMARY = [
+    ('Static-context Transformer', 'Telemetry Transformer', 'Static T − Telemetry T'),
+    ('History-summary Transformer', 'Telemetry Transformer', 'History T − Telemetry T'),
+    ('Dynamic-state Transformer', 'Telemetry Transformer', 'Dynamic T − Telemetry T'),
+    ('Dynamic-state Transformer', 'Static-context Transformer', 'Dynamic T − Static T'),
+    ('Dynamic-state Transformer', 'History-summary Transformer', 'Dynamic T − History T'),
+    ('Dynamic-state Transformer', 'Random Forest', 'Dynamic T − RF'),
+    ('Dynamic-state Transformer', 'XGBoost', 'Dynamic T − XGB'),
+    ('Dynamic-state Transformer', 'GRU', 'Dynamic T − GRU'),
+    ('Dynamic-state Transformer', 'LSTM', 'Dynamic T − LSTM'),
+]
+SECONDARY = [(m + ' + state', m, f'{s} + state − {s}')
+             for m, s in [('Random Forest', 'RF'), ('XGBoost', 'XGB'),
+                          ('GRU', 'GRU'), ('LSTM', 'LSTM')]]
+PROFILES = [('Metadata', '#0072B2', -.13), ('Restricted', '#D55E00', .13)]
+
+
+def draw_paired_auprc(csv_path, output):
+    with csv_path.open(newline='') as f:
+        rows = list(csv.DictReader(f))
+    families = [('Primary', PRIMARY), ('Secondary confirmatory', SECONDARY)]
+    expected = {(fam, a, b, p) for fam, pairs in families for a, b, _ in pairs
+                for p, _, _ in PROFILES}
+    selected = [r for r in rows if r['family'] in {f for f, _ in families}]
+    by_key = {(r['family'], r['model_a'], r['model_b'], r['profile']): r
+              for r in selected}
+    assert len(selected) == len(by_key) == len(expected) == 26
+    assert set(by_key) == expected
+    plt.rcdefaults()
+    plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 8.3,
+                         'pdf.fonttype': 42, 'axes.titlesize': 9.2,
+                         'axes.labelsize': 9.0, 'xtick.labelsize': 8.2,
+                         'ytick.labelsize': 8.2})
+    fig = plt.figure(figsize=(7.22, 3.78))
+    axes = [fig.add_axes([.215, .20, .321, .74]),
+            fig.add_axes([.741, .20, .231, .74])]
+    sig = []
+    per_family = {f: [] for f, _ in families}
+    for ax, (family, pairs), title in zip(
+            axes, families, ['(a) Transformer contrasts', '(b) Within-family augmentation']):
+        ax.set(xlim=(-.07, .09), xticks=[-.05, 0, .05],
+               ylim=(len(pairs)-.5, -.5), yticks=range(len(pairs)),
+               yticklabels=[label for _, _, label in pairs],
+               xlabel='Difference in AUPRC', title=title)
+        ax.spines[['top', 'right']].set_visible(False)
+        ax.spines[['bottom', 'left']].set_linewidth(.6)
+        ax.tick_params(length=3.0, width=.6)
+        ax.grid(axis='x', color='#e5e5e5', lw=.55)
+        ax.axvline(0, color='#666666', linestyle='--', lw=.7, zorder=1)
+        for y, (a, b, _) in enumerate(pairs):
+            for profile, color, offset in PROFILES:
+                r = by_key[(family, a, b, profile)]
+                delta, lo, hi, p = (float(r[k]) for k in ('diff', 'ci95_lo', 'ci95_hi', 'p_holm'))
+                assert lo <= delta <= hi and 0 <= p <= 1
+                sig.append(p < .05)
+                per_family[family].append(p < .05)
+                ax.errorbar(delta, y + offset, xerr=[[delta-lo], [hi-delta]],
+                            fmt='o', color=color, markerfacecolor=color if p < .05 else 'white',
+                            markeredgecolor=color, markeredgewidth=.9, markersize=4.2,
+                            capsize=2, capthick=.8, elinewidth=.9, zorder=3)
+    handles = [
+        Line2D([], [], marker='o', ls='', color=color, markersize=5.6, label=profile)
+        for profile, color, _ in PROFILES
+    ] + [Line2D([], [], marker='o', ls='', color='#333333', markerfacecolor='white',
+                markersize=5.6, label='Holm p ≥ 0.05')]
+    fig.legend(handles=handles, loc='lower center', bbox_to_anchor=(.50, .006),
+               ncol=3, frameon=False, fontsize=8.3, columnspacing=2.1)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(output, metadata={'Title': 'Paired AUPRC contrasts'})
+    plt.close(fig)
+    for family, flags in per_family.items():
+        print(f'{family}: {sum(flags)}/{len(flags)} significant.')
+    print(f'Figure 3: {len(sig)} paired contrasts, {sum(sig)} significant, {len(sig)-sum(sig)} non-significant.')
+
+
+draw_paired_auprc(ROOT/'evidence/table_all_38_paired_contrasts.csv',
+                  out/'fig4_paired_auprc.pdf')
+
+
+# FIGURE 4. Operational trade-offs (historical filename retained).
 # Preserve the original operational trade-off rendering settings.
 plt.rcdefaults()
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':8.5,'pdf.fonttype':42,'axes.labelsize':9})

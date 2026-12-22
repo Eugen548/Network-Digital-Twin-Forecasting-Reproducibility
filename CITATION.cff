@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-9379-9565"
   - family-names: Rădoi
     given-names: Anamaria
+    orcid: "https://orcid.org/0000-0002-7577-1067"
   - family-names: Robe-Voinea
     given-names: Elena-Grațiela
     orcid: "https://orcid.org/0000-0002-4341-4268"
@@ -16,5 +17,6 @@ authors:
     orcid: "https://orcid.org/0000-0003-4981-6484"
   - family-names: Leu
     given-names: Claudia-Gabriela
+    orcid: "https://orcid.org/0009-0009-0719-6484"
 repository-code: "https://github.com/Eugen548/Network-Digital-Twin-Forecasting-Reproducibility"
-version: 1.0.1
+version: 1.0.2

@@ -1,5 +1,12 @@
 # Changes
 
+## v1.0.2 — consolidated manuscript reproducibility (2026-12-22)
+
+- Unified figure regeneration for all four manuscript figures in `redraw_figures.py`, including the reconstruction of Fig. 3 from 18 primary and eight secondary-confirmatory frozen paired contrasts.
+- Retained all four canonical manuscript PDFs and all eight evidence CSVs byte-for-byte from v1.0.1. Regenerated Fig. 3 uses the same observed differences, confidence intervals, and Holm-adjusted p-values, with minor visual-rendering differences from the archived PDF. No statistical inference is recomputed.
+- Completed author ORCID metadata and synchronized the versioned documentation and SHA-256 manifest. The existing software releases v1.0.0 and v1.0.1 are retained.
+- No new experimental runs, refitting, threshold adjustment, reserved-test access, or changes to the frozen numerical evidence, selected weights, underlying source references, and separate Zenodo v1.0.0 deposit.
+
 ## v1.0.1 — manuscript alignment (2026-12-22)
 
 - Updated the logical architecture (readiness gate, scheduled cutoff, dynamic state, common eligibility and separate workload/evaluation paths) and temporal contract PDFs to the manuscript's final schematics.
